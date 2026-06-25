@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Descargas temporales del servidor
+snapsave_*/
+*.part
+*.ytdl
+
+# Sistema
+.DS_Store
+
+# Editor
+.vscode/
